@@ -1,0 +1,1 @@
+This repository contains code, data and graphs for my recent paper. Naturally, as this is my first endevour, it is going to be updated a lot until I learn how to format it with accordance to the norms of sharing such results.
