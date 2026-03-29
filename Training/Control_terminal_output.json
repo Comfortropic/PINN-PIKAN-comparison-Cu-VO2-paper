@@ -1,0 +1,513 @@
+{
+  "runs": [
+    {
+      "method": "PINN",
+      "material": "Cu",
+      "noise": 0.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.00747, 0.0146, 0.388, 0.0438], "test_loss": [0.00747, 0.0146, 0.388, 0.0438], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.20},
+            {"step": 200, "test_metric": 1.16},
+            {"step": 300, "test_metric": 1.08},
+            {"step": 400, "test_metric": 0.988},
+            {"step": 500, "test_metric": 0.842},
+            {"step": 600, "test_metric": 0.679},
+            {"step": 700, "test_metric": 0.540},
+            {"step": 800, "test_metric": 0.458},
+            {"step": 900, "test_metric": 0.428},
+            {"step": 1000, "train_loss": [0.00228, 0.000793, 0.000864, 0.000649], "test_loss": [0.00228, 0.000793, 0.000864, 0.000649], "test_metric": 0.425},
+            {"step": 1100, "test_metric": 0.429},
+            {"step": 1200, "test_metric": 0.434},
+            {"step": 1300, "test_metric": 0.438},
+            {"step": 1400, "test_metric": 0.442},
+            {"step": 1500, "test_metric": 0.446},
+            {"step": 1600, "test_metric": 0.450},
+            {"step": 1700, "test_metric": 0.453},
+            {"step": 1800, "test_metric": 0.456},
+            {"step": 1900, "test_metric": 0.458},
+            {"step": 2000, "train_loss": [0.000433, 0.000155, 0.000134, 0.000118], "test_loss": [0.000433, 0.000155, 0.000134, 0.000118], "test_metric": 0.459}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000433, 0.000155, 0.000134, 0.000118], "test_loss": [0.000433, 0.000155, 0.000134, 0.000118], "test_metric": 0.459},
+            {"step": 2600, "train_loss": [6.6e-06, 2.32e-05, 5.97e-06, 9.14e-05], "test_loss": [6.6e-06, 2.32e-05, 5.97e-06, 9.14e-05], "test_metric": 0.459}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.00084, "test_loss": 0.00084, "test_metric": []},
+        {"step": 2600, "train_loss": 0.000127, "test_loss": 0.000127, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PIKAN",
+      "material": "Cu",
+      "noise": 0.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.0308, 0.0188, 0.397, 0.0434], "test_loss": [0.0308, 0.0188, 0.397, 0.0434], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.05},
+            {"step": 200, "test_metric": 0.930},
+            {"step": 300, "test_metric": 0.798},
+            {"step": 400, "test_metric": 0.721},
+            {"step": 500, "test_metric": 0.661},
+            {"step": 600, "test_metric": 0.608},
+            {"step": 700, "test_metric": 0.566},
+            {"step": 800, "test_metric": 0.535},
+            {"step": 900, "test_metric": 0.515},
+            {"step": 1000, "train_loss": [0.000178, 1.1e-05, 7.36e-06, 4.93e-06], "test_loss": [0.000178, 1.1e-05, 7.36e-06, 4.93e-06], "test_metric": 0.504},
+            {"step": 1100, "test_metric": 0.499},
+            {"step": 1200, "test_metric": 0.497},
+            {"step": 1300, "test_metric": 0.495},
+            {"step": 1400, "test_metric": 0.495},
+            {"step": 1500, "test_metric": 0.494},
+            {"step": 1600, "test_metric": 0.494},
+            {"step": 1700, "test_metric": 0.494},
+            {"step": 1800, "test_metric": 0.494},
+            {"step": 1900, "test_metric": 0.494},
+            {"step": 2000, "train_loss": [0.000136, 6.97e-06, 5.95e-06, 1.93e-06], "test_loss": [0.000136, 6.97e-06, 5.95e-06, 1.93e-06], "test_metric": 0.494}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000136, 6.97e-06, 5.95e-06, 1.93e-06], "test_loss": [0.000136, 6.97e-06, 5.95e-06, 1.93e-06], "test_metric": 0.494},
+            {"step": 2076, "train_loss": [8.19e-05, 5.92e-06, 5.21e-06, 1.77e-06], "test_loss": [8.19e-05, 5.92e-06, 5.21e-06, 1.77e-06], "test_metric": 0.494}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.000151, "test_loss": 0.000151, "test_metric": []},
+        {"step": 2076, "train_loss": 9.48e-05, "test_loss": 9.48e-05, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PINN",
+      "material": "VO2",
+      "noise": 0.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.000607, 0.00433, 0.549, 0.149], "test_loss": [0.000607, 0.00433, 0.549, 0.149], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.15},
+            {"step": 200, "test_metric": 1.32},
+            {"step": 300, "test_metric": 1.17},
+            {"step": 400, "test_metric": 0.972},
+            {"step": 500, "test_metric": 0.798},
+            {"step": 600, "test_metric": 0.622},
+            {"step": 700, "test_metric": 0.423},
+            {"step": 800, "test_metric": 0.164},
+            {"step": 900, "test_metric": 0.0965},
+            {"step": 1000, "train_loss": [0.00594, 0.000346, 0.0055, 0.0097], "test_loss": [0.00594, 0.000346, 0.0055, 0.0097], "test_metric": 0.108},
+            {"step": 1100, "test_metric": 0.117},
+            {"step": 1200, "test_metric": 0.125},
+            {"step": 1300, "test_metric": 0.132},
+            {"step": 1400, "test_metric": 0.138},
+            {"step": 1500, "test_metric": 0.144},
+            {"step": 1600, "test_metric": 0.149},
+            {"step": 1700, "test_metric": 0.154},
+            {"step": 1800, "test_metric": 0.160},
+            {"step": 1900, "test_metric": 0.164},
+            {"step": 2000, "train_loss": [0.00531, 0.00013, 0.00142, 0.00522], "test_loss": [0.00531, 0.00013, 0.00142, 0.00522], "test_metric": 0.168}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.00531, 0.00013, 0.00142, 0.00522], "test_loss": [0.00531, 0.00013, 0.00142, 0.00522], "test_metric": 0.168},
+            {"step": 3000, "train_loss": [0.000953, 0.00013, 0.00102, 0.00546], "test_loss": [0.000953, 0.00013, 0.00102, 0.00546]},
+            {"step": 4000, "train_loss": [0.000642, 0.000138, 0.000995, 0.0055], "test_loss": [0.000642, 0.000138, 0.000995, 0.0055]},
+            {"step": 4276, "train_loss": [0.000626, 0.000143, 0.000983, 0.00549], "test_loss": [0.000626, 0.000143, 0.000983, 0.00549], "test_metric": 0.168}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.0121, "test_loss": 0.0121, "test_metric": []},
+        {"step": 4276, "train_loss": 0.00724, "test_loss": 0.00724, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PIKAN",
+      "material": "VO2",
+      "noise": 0.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.000984, 0.0172, 0.396, 0.0762], "test_loss": [0.000984, 0.0172, 0.396, 0.0762], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.03},
+            {"step": 200, "test_metric": 0.843},
+            {"step": 300, "test_metric": 0.711},
+            {"step": 400, "test_metric": 0.657},
+            {"step": 500, "test_metric": 0.617},
+            {"step": 600, "test_metric": 0.581},
+            {"step": 700, "test_metric": 0.548},
+            {"step": 800, "test_metric": 0.520},
+            {"step": 900, "test_metric": 0.496},
+            {"step": 1000, "train_loss": [0.000724, 3.79e-05, 0.000148, 1.58e-05], "test_loss": [0.000724, 3.79e-05, 0.000148, 1.58e-05], "test_metric": 0.478},
+            {"step": 1100, "test_metric": 0.466},
+            {"step": 1200, "test_metric": 0.457},
+            {"step": 1300, "test_metric": 0.453},
+            {"step": 1400, "test_metric": 0.451},
+            {"step": 1500, "test_metric": 0.450},
+            {"step": 1600, "test_metric": 0.449},
+            {"step": 1700, "test_metric": 0.448},
+            {"step": 1800, "test_metric": 0.449},
+            {"step": 1900, "test_metric": 0.450},
+            {"step": 2000, "train_loss": [0.000352, 9.45e-06, 4.07e-05, 4.5e-05], "test_loss": [0.000352, 9.45e-06, 4.07e-05, 4.5e-05], "test_metric": 0.451}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000352, 9.45e-06, 4.07e-05, 4.5e-05], "test_loss": [0.000352, 9.45e-06, 4.07e-05, 4.5e-05], "test_metric": 0.451},
+            {"step": 2034, "train_loss": [0.000331, 9.6e-06, 4.2e-05, 4.09e-05], "test_loss": [0.000331, 9.6e-06, 4.2e-05, 4.09e-05], "test_metric": 0.451}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.000447, "test_loss": 0.000447, "test_metric": []},
+        {"step": 2034, "train_loss": 0.000423, "test_loss": 0.000423, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PINN",
+      "material": "Cu",
+      "noise": 5.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.00392, 0.00433, 0.549, 0.0639], "test_loss": [0.00392, 0.00433, 0.549, 0.0639], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.19},
+            {"step": 200, "test_metric": 1.19},
+            {"step": 300, "test_metric": 1.14},
+            {"step": 400, "test_metric": 1.08},
+            {"step": 500, "test_metric": 0.990},
+            {"step": 600, "test_metric": 0.846},
+            {"step": 700, "test_metric": 0.655},
+            {"step": 800, "test_metric": 0.474},
+            {"step": 900, "test_metric": 0.393},
+            {"step": 1000, "train_loss": [0.00399, 0.00193, 0.00212, 0.00191], "test_loss": [0.00399, 0.00193, 0.00212, 0.00191], "test_metric": 0.390},
+            {"step": 1100, "test_metric": 0.402},
+            {"step": 1200, "test_metric": 0.411},
+            {"step": 1300, "test_metric": 0.418},
+            {"step": 1400, "test_metric": 0.424},
+            {"step": 1500, "test_metric": 0.429},
+            {"step": 1600, "test_metric": 0.433},
+            {"step": 1700, "test_metric": 0.437},
+            {"step": 1800, "test_metric": 0.441},
+            {"step": 1900, "test_metric": 0.445},
+            {"step": 2000, "train_loss": [0.000641, 0.000111, 0.000158, 0.00034], "test_loss": [0.000641, 0.000111, 0.000158, 0.00034], "test_metric": 0.448}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000641, 0.000111, 0.000158, 0.00034], "test_loss": [0.000641, 0.000111, 0.000158, 0.00034], "test_metric": 0.448},
+            {"step": 2334, "train_loss": [1.01e-05, 4.53e-05, 1e-05, 0.000341], "test_loss": [1.01e-05, 4.53e-05, 1e-05, 0.000341], "test_metric": 0.448}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.00125, "test_loss": 0.00125, "test_metric": []},
+        {"step": 2334, "train_loss": 0.000407, "test_loss": 0.000407, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PIKAN",
+      "material": "Cu",
+      "noise": 5.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.0311, 0.0172, 0.396, 0.0439], "test_loss": [0.0311, 0.0172, 0.396, 0.0439], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.05},
+            {"step": 200, "test_metric": 0.927},
+            {"step": 300, "test_metric": 0.796},
+            {"step": 400, "test_metric": 0.724},
+            {"step": 500, "test_metric": 0.671},
+            {"step": 600, "test_metric": 0.625},
+            {"step": 700, "test_metric": 0.587},
+            {"step": 800, "test_metric": 0.556},
+            {"step": 900, "test_metric": 0.534},
+            {"step": 1000, "train_loss": [0.000223, 3.11e-05, 1.08e-05, 0.000157], "test_loss": [0.000223, 3.11e-05, 1.08e-05, 0.000157], "test_metric": 0.520},
+            {"step": 1100, "test_metric": 0.512},
+            {"step": 1200, "test_metric": 0.507},
+            {"step": 1300, "test_metric": 0.505},
+            {"step": 1400, "test_metric": 0.503},
+            {"step": 1500, "test_metric": 0.503},
+            {"step": 1600, "test_metric": 0.502},
+            {"step": 1700, "test_metric": 0.502},
+            {"step": 1800, "test_metric": 0.502},
+            {"step": 1900, "test_metric": 0.502},
+            {"step": 2000, "train_loss": [0.000115, 1.15e-05, 6.59e-06, 0.000152], "test_loss": [0.000115, 1.15e-05, 6.59e-06, 0.000152], "test_metric": 0.501}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000115, 1.15e-05, 6.59e-06, 0.000152], "test_loss": [0.000115, 1.15e-05, 6.59e-06, 0.000152], "test_metric": 0.501},
+            {"step": 2039, "train_loss": [0.00011, 1.02e-05, 5.95e-06, 0.000152], "test_loss": [0.00011, 1.02e-05, 5.95e-06, 0.000152], "test_metric": 0.501}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.000285, "test_loss": 0.000285, "test_metric": []},
+        {"step": 2039, "train_loss": 0.000278, "test_loss": 0.000278, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PINN",
+      "material": "VO2",
+      "noise": 5.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.000607, 0.00433, 0.549, 0.149], "test_loss": [0.000607, 0.00433, 0.549, 0.149], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.15},
+            {"step": 200, "test_metric": 1.32},
+            {"step": 300, "test_metric": 1.17},
+            {"step": 400, "test_metric": 0.972},
+            {"step": 500, "test_metric": 0.798},
+            {"step": 600, "test_metric": 0.622},
+            {"step": 700, "test_metric": 0.422},
+            {"step": 800, "test_metric": 0.164},
+            {"step": 900, "test_metric": 0.0963},
+            {"step": 1000, "train_loss": [0.00597, 0.000342, 0.00545, 0.0101], "test_loss": [0.00597, 0.000342, 0.00545, 0.0101], "test_metric": 0.108},
+            {"step": 1100, "test_metric": 0.118},
+            {"step": 1200, "test_metric": 0.126},
+            {"step": 1300, "test_metric": 0.133},
+            {"step": 1400, "test_metric": 0.139},
+            {"step": 1500, "test_metric": 0.145},
+            {"step": 1600, "test_metric": 0.150},
+            {"step": 1700, "test_metric": 0.155},
+            {"step": 1800, "test_metric": 0.160},
+            {"step": 1900, "test_metric": 0.165},
+            {"step": 2000, "train_loss": [0.00532, 0.000138, 0.00139, 0.00564], "test_loss": [0.00532, 0.000138, 0.00139, 0.00564], "test_metric": 0.168}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.00532, 0.000138, 0.00139, 0.00564], "test_loss": [0.00532, 0.000138, 0.00139, 0.00564], "test_metric": 0.168},
+            {"step": 3000, "train_loss": [0.000847, 0.000136, 0.000969, 0.0059], "test_loss": [0.000847, 0.000136, 0.000969, 0.0059]},
+            {"step": 4000, "train_loss": [0.000657, 0.000147, 0.000967, 0.0059], "test_loss": [0.000657, 0.000147, 0.000967, 0.0059]},
+            {"step": 4360, "train_loss": [0.000631, 0.000132, 0.000971, 0.0059], "test_loss": [0.000631, 0.000132, 0.000971, 0.0059], "test_metric": 0.168}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.0125, "test_loss": 0.0125, "test_metric": []},
+        {"step": 4360, "train_loss": 0.00764, "test_loss": 0.00764, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PIKAN",
+      "material": "VO2",
+      "noise": 5.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.000984, 0.0172, 0.396, 0.0766], "test_loss": [0.000984, 0.0172, 0.396, 0.0766], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.03},
+            {"step": 200, "test_metric": 0.844},
+            {"step": 300, "test_metric": 0.712},
+            {"step": 400, "test_metric": 0.662},
+            {"step": 500, "test_metric": 0.625},
+            {"step": 600, "test_metric": 0.592},
+            {"step": 700, "test_metric": 0.562},
+            {"step": 800, "test_metric": 0.536},
+            {"step": 900, "test_metric": 0.513},
+            {"step": 1000, "train_loss": [0.00076, 4.19e-05, 0.000158, 0.000342], "test_loss": [0.00076, 4.19e-05, 0.000158, 0.000342], "test_metric": 0.494},
+            {"step": 1100, "test_metric": 0.480},
+            {"step": 1200, "test_metric": 0.469},
+            {"step": 1300, "test_metric": 0.462},
+            {"step": 1400, "test_metric": 0.457},
+            {"step": 1500, "test_metric": 0.455},
+            {"step": 1600, "test_metric": 0.455},
+            {"step": 1700, "test_metric": 0.457},
+            {"step": 1800, "test_metric": 0.459},
+            {"step": 1900, "test_metric": 0.306},
+            {"step": 2000, "train_loss": [0.00599, 0.00271, 0.00435, 0.00897], "test_loss": [0.00599, 0.00271, 0.00435, 0.00897], "test_metric": 0.145}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.00599, 0.00271, 0.00435, 0.00897], "test_loss": [0.00599, 0.00271, 0.00435, 0.00897], "test_metric": 0.145},
+            {"step": 2007, "train_loss": [0.00545, 0.00262, 0.00315, 0.00892], "test_loss": [0.00545, 0.00262, 0.00315, 0.00892], "test_metric": 0.145}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 1000, "train_loss": 0.0013, "test_loss": 0.0013, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PINN",
+      "material": "Cu",
+      "noise": 15.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.00392, 0.00433, 0.549, 0.066], "test_loss": [0.00392, 0.00433, 0.549, 0.066], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.19},
+            {"step": 200, "test_metric": 1.19},
+            {"step": 300, "test_metric": 1.14},
+            {"step": 400, "test_metric": 1.08},
+            {"step": 500, "test_metric": 0.989},
+            {"step": 600, "test_metric": 0.845},
+            {"step": 700, "test_metric": 0.655},
+            {"step": 800, "test_metric": 0.473},
+            {"step": 900, "test_metric": 0.393},
+            {"step": 1000, "train_loss": [0.00396, 0.00191, 0.00208, 0.00341], "test_loss": [0.00396, 0.00191, 0.00208, 0.00341], "test_metric": 0.390},
+            {"step": 1100, "test_metric": 0.402},
+            {"step": 1200, "test_metric": 0.411},
+            {"step": 1300, "test_metric": 0.418},
+            {"step": 1400, "test_metric": 0.424},
+            {"step": 1500, "test_metric": 0.429},
+            {"step": 1600, "test_metric": 0.433},
+            {"step": 1700, "test_metric": 0.437},
+            {"step": 1800, "test_metric": 0.441},
+            {"step": 1900, "test_metric": 0.445},
+            {"step": 2000, "train_loss": [0.00065, 0.00013, 0.000155, 0.00181], "test_loss": [0.00065, 0.00013, 0.000155, 0.00181], "test_metric": 0.448}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.00065, 0.00013, 0.000155, 0.00181], "test_loss": [0.00065, 0.00013, 0.000155, 0.00181], "test_metric": 0.448},
+            {"step": 2331, "train_loss": [1.03e-05, 4.42e-05, 8.61e-06, 0.00182], "test_loss": [1.03e-05, 4.42e-05, 8.61e-06, 0.00182], "test_metric": 0.448}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.00274, "test_loss": 0.00274, "test_metric": []},
+        {"step": 2331, "train_loss": 0.00188, "test_loss": 0.00188, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PIKAN",
+      "material": "Cu",
+      "noise": 15.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.0311, 0.0172, 0.396, 0.0459], "test_loss": [0.0311, 0.0172, 0.396, 0.0459], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.05},
+            {"step": 200, "test_metric": 0.928},
+            {"step": 300, "test_metric": 0.799},
+            {"step": 400, "test_metric": 0.733},
+            {"step": 500, "test_metric": 0.684},
+            {"step": 600, "test_metric": 0.642},
+            {"step": 700, "test_metric": 0.605},
+            {"step": 800, "test_metric": 0.575},
+            {"step": 900, "test_metric": 0.553},
+            {"step": 1000, "train_loss": [0.000219, 4.3e-05, 1.68e-05, 0.00133], "test_loss": [0.000219, 4.3e-05, 1.68e-05, 0.00133], "test_metric": 0.538},
+            {"step": 1100, "test_metric": 0.529},
+            {"step": 1200, "test_metric": 0.523},
+            {"step": 1300, "test_metric": 0.520},
+            {"step": 1400, "test_metric": 0.518},
+            {"step": 1500, "test_metric": 0.517},
+            {"step": 1600, "test_metric": 0.517},
+            {"step": 1700, "test_metric": 0.516},
+            {"step": 1800, "test_metric": 0.516},
+            {"step": 1900, "test_metric": 0.516},
+            {"step": 2000, "train_loss": [0.000137, 1.72e-05, 9.97e-06, 0.00133], "test_loss": [0.000137, 1.72e-05, 9.97e-06, 0.00133], "test_metric": 0.516}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000137, 1.72e-05, 9.97e-06, 0.00133], "test_loss": [0.000137, 1.72e-05, 9.97e-06, 0.00133], "test_metric": 0.516},
+            {"step": 2056, "train_loss": [0.000114, 1.55e-05, 9.29e-06, 0.00133], "test_loss": [0.000114, 1.55e-05, 9.29e-06, 0.00133], "test_metric": 0.516}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.00149, "test_loss": 0.00149, "test_metric": []},
+        {"step": 2056, "train_loss": 0.00147, "test_loss": 0.00147, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PINN",
+      "material": "VO2",
+      "noise": 15.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.000607, 0.00433, 0.549, 0.152], "test_loss": [0.000607, 0.00433, 0.549, 0.152], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.15},
+            {"step": 200, "test_metric": 1.32},
+            {"step": 300, "test_metric": 1.17},
+            {"step": 400, "test_metric": 0.972},
+            {"step": 500, "test_metric": 0.798},
+            {"step": 600, "test_metric": 0.622},
+            {"step": 700, "test_metric": 0.422},
+            {"step": 800, "test_metric": 0.164},
+            {"step": 900, "test_metric": 0.0969},
+            {"step": 1000, "train_loss": [0.00603, 0.00034, 0.0054, 0.0134], "test_loss": [0.00603, 0.00034, 0.0054, 0.0134], "test_metric": 0.109},
+            {"step": 1100, "test_metric": 0.118},
+            {"step": 1200, "test_metric": 0.127},
+            {"step": 1300, "test_metric": 0.134},
+            {"step": 1400, "test_metric": 0.140},
+            {"step": 1500, "test_metric": 0.145},
+            {"step": 1600, "test_metric": 0.151},
+            {"step": 1700, "test_metric": 0.156},
+            {"step": 1800, "test_metric": 0.161},
+            {"step": 1900, "test_metric": 0.165},
+            {"step": 2000, "train_loss": [0.00535, 0.000138, 0.00135, 0.00892], "test_loss": [0.00535, 0.000138, 0.00135, 0.00892], "test_metric": 0.169}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.00535, 0.000138, 0.00135, 0.00892], "test_loss": [0.00535, 0.000138, 0.00135, 0.00892], "test_metric": 0.169},
+            {"step": 3000, "train_loss": [0.000937, 0.000117, 0.000989, 0.00913], "test_loss": [0.000937, 0.000117, 0.000989, 0.00913]},
+            {"step": 4000, "train_loss": [0.000728, 0.000135, 0.000961, 0.00914], "test_loss": [0.000728, 0.000135, 0.000961, 0.00914]},
+            {"step": 4633, "train_loss": [0.000662, 0.000131, 0.000956, 0.00915], "test_loss": [0.000662, 0.000131, 0.000956, 0.00915], "test_metric": 0.169}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.0158, "test_loss": 0.0158, "test_metric": []},
+        {"step": 4633, "train_loss": 0.0109, "test_loss": 0.0109, "test_metric": []}
+      ]
+    },
+    {
+      "method": "PIKAN",
+      "material": "VO2",
+      "noise": 15.0,
+      "phases": [
+        {
+          "steps": [
+            {"step": 0, "train_loss": [0.000984, 0.0172, 0.396, 0.0793], "test_loss": [0.000984, 0.0172, 0.396, 0.0793], "test_metric": 1.10},
+            {"step": 100, "test_metric": 1.03},
+            {"step": 200, "test_metric": 0.844},
+            {"step": 300, "test_metric": 0.713},
+            {"step": 400, "test_metric": 0.662},
+            {"step": 500, "test_metric": 0.625},
+            {"step": 600, "test_metric": 0.593},
+            {"step": 700, "test_metric": 0.564},
+            {"step": 800, "test_metric": 0.540},
+            {"step": 900, "test_metric": 0.521},
+            {"step": 1000, "train_loss": [0.000795, 4.23e-05, 0.000128, 0.0029], "test_loss": [0.000795, 4.23e-05, 0.000128, 0.0029], "test_metric": 0.508},
+            {"step": 1100, "test_metric": 0.498},
+            {"step": 1200, "test_metric": 0.491},
+            {"step": 1300, "test_metric": 0.488},
+            {"step": 1400, "test_metric": 0.487},
+            {"step": 1500, "test_metric": 0.486},
+            {"step": 1600, "test_metric": 0.486},
+            {"step": 1700, "test_metric": 0.487},
+            {"step": 1800, "test_metric": 0.488},
+            {"step": 1900, "test_metric": 0.489},
+            {"step": 2000, "train_loss": [0.000421, 9.13e-06, 4.31e-05, 0.0029], "test_loss": [0.000421, 9.13e-06, 4.31e-05, 0.0029], "test_metric": 0.491}
+          ]
+        },
+        {
+          "steps": [
+            {"step": 2000, "train_loss": [0.000421, 9.13e-06, 4.31e-05, 0.0029], "test_loss": [0.000421, 9.13e-06, 4.31e-05, 0.0029], "test_metric": 0.491},
+            {"step": 2019, "train_loss": [0.00041, 8.66e-06, 4.19e-05, 0.0029], "test_loss": [0.00041, 8.66e-06, 4.19e-05, 0.0029], "test_metric": 0.491}
+          ]
+        }
+      ],
+      "best_models": [
+        {"step": 2000, "train_loss": 0.00337, "test_loss": 0.00337, "test_metric": []},
+        {"step": 2019, "train_loss": 0.00336, "test_loss": 0.00336, "test_metric": []}
+      ]
+    }
+  ]
+}
